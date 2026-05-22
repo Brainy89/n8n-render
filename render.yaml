@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: n8n
+    env: docker
+    plan: free
+
+    envVars:
+      - key: DB_TYPE
+        value: postgresdb
+
+      - key: N8N_RUNNERS_ENABLED
+        value: true
+
+      - key: N8N_HOST
+        value: leo-digit.onrender.com
+
+      - key: WEBHOOK_URL
+        value: https://leo-digit.onrender.com
+
+      - key: GENERIC_TIMEZONE
+        value: Asia/Yangon
